@@ -1,0 +1,21 @@
+{
+  "name": "tiny-bug-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A minimal but polished full-stack bug tracker",
+  "scripts": {
+    "dev": "pnpm run --parallel dev",
+    "dev:backend": "pnpm --filter backend dev",
+    "dev:frontend": "pnpm --filter frontend dev",
+    "build": "pnpm run --parallel build",
+    "lint": "pnpm run --parallel lint",
+    "db:migrate": "pnpm --filter backend db:migrate",
+    "db:studio": "pnpm --filter backend db:studio"
+  },
+  "keywords": ["bug-tracker", "full-stack", "typescript", "react", "express"],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

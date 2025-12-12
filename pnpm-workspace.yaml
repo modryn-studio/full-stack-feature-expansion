@@ -1,0 +1,11 @@
+packages:
+  - packages/*
+
+ignoredBuiltDependencies:
+  - '@prisma/client'
+  - '@prisma/engines'
+
+onlyBuiltDependencies:
+  - bcrypt
+  - esbuild
+  - prisma
